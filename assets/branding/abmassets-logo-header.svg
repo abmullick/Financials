@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 110 1200 180" role="img" aria-labelledby="title">
   <title id="title">ABMAssets — Financial Technology &amp; Investment Research</title>
-  <image href="/assets/branding/abmassets-logo.png" x="0" y="0" width="1200" height="400" preserveAspectRatio="none"/>
+  <defs>
+    <filter id="transparent-white" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -0.2126 -0.7152 -0.0722 0 1"/>
+      <feComponentTransfer><feFuncA type="linear" slope="1.35" intercept="-0.25"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <image href="/assets/branding/abmassets-logo.png" x="0" y="0" width="1200" height="400" filter="url(#transparent-white)" preserveAspectRatio="none"/>
 </svg>
